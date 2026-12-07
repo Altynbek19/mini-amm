@@ -1,0 +1,9 @@
+.deps/
+.states/
+artifacts/
+.DS_Store
+contracts/HelloWorld.sol
+node_modules/
+.env
+.prettierrc.json
+remix.config.json
